@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Canada Forest Wood Chopping Game</title>
+  <style>
+    body { background: #e0f7fa; margin: 0; font-family: sans-serif; }
+    #gameCanvas { background: #a7d7c5; display: block; margin: 30px auto; border: 3px solid #4e342e; }
+    #ui { text-align: center; margin-top: 10px; }
+    #ui span { margin: 0 20px; font-size: 1.2em; }
+    #instructions { margin-top: 10px; color: #333; }
+  </style>
+</head>
+<body>
+  <canvas id="gameCanvas" width="800" height="500"></canvas>
+  <div id="ui">
+    <span id="money">Raha: $0</span>
+    <span id="wood">Puit: 0</span>
+    <span id="carried">Kaasas: 0</span>
+    <div id="instructions">Liigu: WASD või nooled | Lõhu puu: Tühik | Too puit koju: mine maja juurde</div>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
